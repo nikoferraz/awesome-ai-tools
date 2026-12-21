@@ -76,6 +76,8 @@
 
 **[⬆ back to top](#contents)**
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Inspect a Python permission dispatcher and scripted tutoring-agent checks for confirmation, restricted actions and source quoting; mock evaluation runs without an API key.
 ## Orchestration & Agents
 
 *Frameworks for building and orchestrating LLM-powered applications and multi-agent systems.*
