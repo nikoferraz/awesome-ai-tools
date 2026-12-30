@@ -73,6 +73,7 @@
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) - Agent evaluation framework with sandboxed execution for 50+ benchmarks.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Agent platform with integrated evaluation pipeline.
 - [OpenAI Evals](https://github.com/openai/evals) - Open-source framework and registry of benchmarks for evaluating model performance.
+- [NeoMundi n8n mission comparison](https://github.com/neomundi-io/n8n-nodes-neomundi) - Replay a fixed pair of agent missions to locate the workflow step where reported token usage changed.
 
 **[⬆ back to top](#contents)**
 
